@@ -1,0 +1,14 @@
+
+node_modules/
+.env
+.env.*
+!.env.example
+!.env.tmpl
+*.pem
+*.key
+secrets.env
+dist/
+build/
+.next/
+__pycache__/
+*.log

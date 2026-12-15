@@ -3,7 +3,7 @@ services:
     build: .
     image: chinhchu-demo:latest
     ports:
-      - "${PORT:-8080}:80"
+      - "${PORT:-8088}:80"
     restart: unless-stopped
     healthcheck:
       test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
